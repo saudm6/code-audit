@@ -21,14 +21,13 @@ Everything goes in `build-artifacts/audit-<date>/` in the working directory.
 
 ## Requirements
 
-- [Claude Code](https://claude.com/claude-code)
-- Access to the Opus and Fable 5.2 models
-- The [pstack](https://github.com/michael-denyer/pstack-claude) plugin, for `pstack:interrogate`
-- These skills, installed in `~/.claude/skills/`:
+Install these before using the skill:
+
+- The [pstack](https://github.com/michael-denyer/pstack-claude) plugin
+- These 3 skills:
   - `structural-design-principles`
   - `codeprobe`
   - `clean-code-davila7`
-- `git`, `bash`, and the GitHub CLI (`gh`) for reading open issues
 
 ## Install
 
