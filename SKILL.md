@@ -19,7 +19,7 @@ The lineup is fixed. Do not ask the user which reviewers or models to use.
 
 How to start each model:
 - **Opus:** use the `Agent` tool with `subagent_type: "general-purpose"`, `model: "opus"` and `run_in_background: true`.
-- **Fable:** use `mcp__t3-code__delegate_task` with `target: {providerInstanceId: "claudeAgent", model: "claude-fable-5-2", options: {effort: "high"}}`. If Fable 5.2 or high effort is not available, stop and tell the user; never fall back to another model.
+- **Fable:** use the `Agent` tool with `subagent_type: "general-purpose"`, `model: "fable"`, `effort: "high"` and `run_in_background: true`. If Fable or high effort is not available, stop and tell the user; never fall back to another model.
 
 Each reviewer and the checker is its own subagent. Never merge two of them into one agent, and never do a reviewer's or the checker's job yourself.
 
@@ -58,7 +58,7 @@ The four rows:
 - `clean-code-davila7`, `CCD-OPUS`
 
 If a reviewer stops early, for example on a usage limit:
-- resume it with `SendMessage` (Opus) or a new `delegate_task` (Fable);
+- resume it with `SendMessage`;
 - tell it to continue from its existing findings file;
 - do not start step 2 until all four have replied with their summary.
 
