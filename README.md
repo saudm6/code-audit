@@ -24,10 +24,15 @@ Everything goes in `build-artifacts/audit-<date>/` in the working directory.
 Install these before using the skill:
 
 - The [pstack](https://github.com/michael-denyer/pstack-claude) plugin
-- These 3 skills:
-  - `structural-design-principles`
-  - `codeprobe`
-  - `clean-code-davila7`
+- These 3 skills, each in its own folder in `~/.claude/skills/`:
+
+  | Skill name code-audit uses | Where to get it |
+  |---|---|
+  | `structural-design-principles` | [TheBushidoCollective/han](https://github.com/TheBushidoCollective/han/tree/main/plugins/core/skills/structural-design-principles) |
+  | `codeprobe` | [machineroom-dev/codeprobe](https://github.com/machineroom-dev/codeprobe/tree/main/skills/codeprobe), with its `codeprobe-*` sub-skills from the same [`skills/`](https://github.com/machineroom-dev/codeprobe/tree/main/skills) folder |
+  | `clean-code-davila7` | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/clean-code) |
+
+  The davila7 skill is published as `clean-code`. Install it in a folder named `clean-code-davila7` and change `name: clean-code` to `name: clean-code-davila7` at the top of its `SKILL.md`, because code-audit calls it by that name.
 
 ## Install
 
